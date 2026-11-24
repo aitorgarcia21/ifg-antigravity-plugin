@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "ifg": {
+      "url": "https://ifg.tax/v1/mcp"
+    }
+  }
+}

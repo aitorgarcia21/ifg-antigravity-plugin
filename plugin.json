@@ -1,0 +1,41 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "ifg",
+  "displayName": "IFG",
+  "version": "1.0.0",
+  "description": "Official, dated and verified tax law for AI agents across 32 European jurisdictions (all 27 EU Member States, Switzerland, the United Kingdom, Monaco, Andorra, Liechtenstein), Israel, 2,389 bilateral tax treaties with MLI effects, EU tax law, OECD Model Commentaries and the UN Model. Eight MCP tools over Streamable HTTP with OAuth 2.1, returning exact official wording at the date of the facts with direct publisher links.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Which official tax sources does IFG cover for Luxembourg?",
+    "Give me the official text of French CGI Article 145 in force today, with its official publisher link.",
+    "Retrieve the cross-border dividend withholding tax rules between France and Switzerland under the treaty and domestic law."
+  ],
+  "author": {
+    "name": "IFG",
+    "email": "contact@ifg.tax",
+    "url": "https://ifg.tax"
+  },
+  "homepage": "https://ifg.tax",
+  "repository": "https://github.com/aitorgarcia21/ifg-antigravity-plugin",
+  "license": "MIT",
+  "keywords": [
+    "tax",
+    "tax-law",
+    "fiscalite",
+    "legal-research",
+    "tax-treaties",
+    "europe",
+    "france",
+    "luxembourg",
+    "switzerland",
+    "belgium",
+    "germany",
+    "italy",
+    "spain",
+    "netherlands",
+    "united-kingdom",
+    "eu-law",
+    "oecd",
+    "mcp"
+  ]
+}
