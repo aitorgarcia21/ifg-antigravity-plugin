@@ -4,7 +4,7 @@
 
 ## Coverage
 
-IFG serves official tax publishers across **32 European jurisdictions** (all **27 EU Member States**, **Switzerland** and its 26 cantons, the **United Kingdom** and devolved nations, **Monaco**, **Andorra** and its parishes, **Liechtenstein**, plus **French overseas territories**), **Israel**, **EU tax law**, **OECD Model Commentaries**, the **UN Model**, and **2,389 bilateral tax treaties** with protocols and MLI effects.
+IFG serves official tax and customs publishers across **33 European countries** (all **27 EU Member States**, **Switzerland** and its 26 cantons, **Germany** and its 16 Länder, **Belgium** and its regions, the **United Kingdom** and devolved nations, **Norway**, **Monaco**, **Andorra** and its parishes, **Liechtenstein**, plus **French overseas territories**), **EU tax law**, **OECD Model Commentaries**, the **UN Model**, **3,617 bilateral tax treaties and protocols** with MLI per-tax effective dates, and **over 1.06 million EU and UK Binding Tariff Information (EBTI / ATaR) customs rulings**.
 
 - **Exact official wording**: codes, statutes, administrative doctrine, rulings, case law, forms and parliamentary history, each with a direct official publisher link.
 - **Point-in-time reading**: retrieve the version applicable on the date of the taxable event, with past and announced future versions.
@@ -40,6 +40,6 @@ Then authorize the `ifg` MCP server once in Antigravity (OAuth 2.1 browser sign-
 
 **Tout le droit fiscal officiel, à la date du fait générateur**, directement dans votre agent IA, avec statut d’applicabilité, versions historiques datées et lien cliquable vers l’éditeur officiel.
 
-- **Périmètre** : 32 États européens (les 27 États membres de l’Union européenne, la Suisse et ses cantons, le Royaume-Uni, Monaco, Andorre, le Liechtenstein et l’outre-mer français), Israël, le droit fiscal de l’Union européenne, les commentaires du Modèle OCDE, le Modèle ONU et 2 389 conventions fiscales bilatérales avec leurs avenants et effets MLI.
+- **Périmètre** : 33 pays européens (les 27 États membres de l’Union européenne, la Suisse et ses 26 cantons, l’Allemagne et ses 16 Länder, la Belgique et ses régions, le Royaume-Uni, la Norvège, Monaco, Andorre, le Liechtenstein et l’outre-mer français), le droit fiscal de l’Union européenne, les commentaires du Modèle OCDE, le Modèle ONU, 3 617 conventions fiscales bilatérales avec leurs avenants et effets MLI impôt par impôt, et plus de 1,06 million de renseignements tarifaires contraignants douaniers (RTC / EBTI).
 - **Serveur MCP distant** (`https://ifg.tax/v1/mcp`, Streamable HTTP, OAuth 2.1 avec PKCE), 8 outils dont `cross_border_sources` et `check_sources`.
 - **Essai gratuit de 7 jours, sans carte bancaire** : à la fin de l’essai, sans abonnement, l’accès s’arrête simplement sans frais. Site : https://ifg.tax · Contact : contact@ifg.tax
